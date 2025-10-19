@@ -1,8 +1,0 @@
-{
-    "cmake.sourceDirectory": "/home/limitbreakers/breakers_ws/src/diffdrive_arduino",
-    "files.associations": {
-        "iosfwd": "cpp",
-        "deque": "cpp",
-        "vector": "cpp"
-    }
-}
